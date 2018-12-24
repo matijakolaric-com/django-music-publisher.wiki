@@ -1,0 +1,1 @@
+[Official Documentation](https://django-music-publisher.readthedocs.io)
