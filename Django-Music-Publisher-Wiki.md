@@ -1,4 +1,4 @@
-# Official Documentation
+1. # Official Documentation
 
 Please note that the official documentation is here: https://django-music-publisher.readthedocs.io
 
